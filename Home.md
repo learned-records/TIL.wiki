@@ -20,10 +20,16 @@ Welcome to the TIL wiki!
 ## Test
 - 빠르게 실행하고 안전하게 리팩토링 할 수 있는 환경 구성하기(Test Code, TDD, DDD)
 - Junit5의 편리한 기능 알아보기
+  - https://github.com/choi-ys/develop-memo/tree/master/session07_develop/part02_junit/junit5/src/test/java/io/example/lifecycle/step01_base_junit5
+  - Assertions
+  - Test Life Cycle(@Before*, @After*)
+  - Nested Test
+  - Parameterzied Test
 - Layer별 Test Case 작성이 필요한 설정 알아보기
 - TC 작성을 위해 공통적으로 필요한 설정 추출하기
 - @WebMvcTest를 조금 더 쉽게 접근하기(RequestBuilder)
 - 매번 SpringContext를 로드하는 테스트 수행 속도 개선하기
+- TestContainer
 
 ## 동작 원리
 - @Trasactional의 동작 원리 알아보기
