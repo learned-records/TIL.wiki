@@ -3,7 +3,7 @@ Welcome to the TIL wiki!
 # TODO
 ## 설계
 - 목표를 구체화 하기(github template)
-- 일관성 있는 프로젝트 진행을 위한 약속(Conventions)
+- 일관성 있는 프로젝트 진행을 위한 규칙 정하기(Conventions)
 - 구현 기능을 좀 더 가독성 있게 표현해보기(Mermaid Chart)
 - 도메인 경계별 Package 구조 설계하기
 
