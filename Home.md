@@ -13,8 +13,11 @@ Welcome to the TIL wiki!
 - Spring Security 기반 프로젝트의 TC 작성법(@WithAnonymousUser)
 - 인증 후 SecurityContextHolder에 저장된 Principal에 조금 더 쉽게 접근하기
 
+## 구현
+- 일관성 있는 예외 처리를 위한 Exception Handler 구성하기
+
 ## Test
-- 명확한 구현 및 오류 조기 발견을 위한 Test Case 작성
+- 빠르게 실행하고 안전하게 리팩토링 할 수 있는 환경 구성하기(Test Code)
 - Layer별 Test Case 작성이 필요한 설정 알아보기
 - TC 작성을 위해 공통적으로 필요한 설정 추출하기
 - @WebMvcTest를 조금 더 쉽게 접근하기(RequestBuilder)
