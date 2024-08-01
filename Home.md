@@ -6,6 +6,7 @@ Welcome to the TIL wiki!
 - 일관성 있는 프로젝트 진행을 위한 규칙 정하기(Conventions)
 - 구현 기능을 좀 더 가독성 있게 표현해보기(Mermaid Chart)
 - 도메인 경계별 Package 구조 설계하기
+- 무분별한 Lombok 사용으로 인해 발생할 수 있는 문제 알아보기
 
 ## 인증/인가
 - JWT를 이용한 인증/인가 플로우 정리
@@ -21,6 +22,19 @@ Welcome to the TIL wiki!
 - Layer별 Test Case 작성이 필요한 설정 알아보기
 - TC 작성을 위해 공통적으로 필요한 설정 추출하기
 - @WebMvcTest를 조금 더 쉽게 접근하기(RequestBuilder)
+- 매번 SpringContext를 로드하는 테스트 수행 속도 개선하기
+
+## 동작 원리
+- @Trasactional의 동작 원리 알아보기
+- PersistContext의 동작 원리 알아보기
+- Spring Proxy의 동작 원리 알아보기
+- Dispatcher Servlet 의 동작 원리 알아보기
+- MySQL Lock의 종류와 동작 원리 알아보기
+- Isolation Level에 따른 문제점과 해결 방안 알아보기
+
+## 한걸음 더
+- JIT Compiler와 GraalVM, HotSpot JVM 살펴보기
+- Project Loom 살펴보기
 
 ## API Docs
 - TC 기반의 API 문서화를 위한 openapi3 + redoc
