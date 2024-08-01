@@ -21,7 +21,7 @@ Welcome to the TIL wiki!
 - 빠르게 실행하고 안전하게 리팩토링 할 수 있는 환경 구성하기(Test Code, TDD, DDD)
 - Junit5의 편리한 기능 알아보기
   - https://github.com/choi-ys/develop-memo/tree/master/session07_develop/part02_junit/junit5/src/test/java/io/example/lifecycle/step01_base_junit5
-  - Assertions
+  - [Assertions](https://github.com/choi-ys/develop-memo/blob/master/session10_nextstep/step01.precourse/mission04_assertj.md)
   - Test Life Cycle(@Before*, @After*)
   - Nested Test
   - Parameterzied Test
@@ -37,7 +37,12 @@ Welcome to the TIL wiki!
 - Spring Proxy의 동작 원리 알아보기
 - Dispatcher Servlet 의 동작 원리 알아보기
 - MySQL Lock의 종류와 동작 원리 알아보기
+
+## 자세히 살펴보기
+- CheckException과 UnCheckedException 살펴보기
 - Isolation Level에 따른 문제점과 해결 방안 알아보기
+- GC 알아보기
+- IO와 NIO, Blocking과 NonBlocking 알아보기
 
 ## 한걸음 더
 - JIT Compiler와 GraalVM, HotSpot JVM 살펴보기
