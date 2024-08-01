@@ -18,7 +18,8 @@ Welcome to the TIL wiki!
 - 일관성 있는 예외 처리를 위한 Exception Handler 구성하기
 
 ## Test
-- 빠르게 실행하고 안전하게 리팩토링 할 수 있는 환경 구성하기(Test Code)
+- 빠르게 실행하고 안전하게 리팩토링 할 수 있는 환경 구성하기(Test Code, TDD, DDD)
+- Junit5의 편리한 기능 알아보기
 - Layer별 Test Case 작성이 필요한 설정 알아보기
 - TC 작성을 위해 공통적으로 필요한 설정 추출하기
 - @WebMvcTest를 조금 더 쉽게 접근하기(RequestBuilder)
