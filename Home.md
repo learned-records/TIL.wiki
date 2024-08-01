@@ -50,3 +50,17 @@ Welcome to the TIL wiki!
 
 ## 성능 테스트
 - 시나리오 별 성능 테스트 (k6)
+
+## Server
+- Redis
+- Kafka
+
+## Devops
+- Docker
+- K8s
+- Helm
+- ArgoCD
+
+## MSA
+- Service Discovery
+- API G/W
