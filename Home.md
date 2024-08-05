@@ -7,6 +7,7 @@ Welcome to the TIL wiki!
 - 구현 기능을 좀 더 가독성 있게 표현해보기(Mermaid Chart)
 - 도메인 경계별 Package 구조 설계하기
 - 무분별한 Lombok 사용으로 인해 발생할 수 있는 문제 알아보기
+- Redis Key format
 
 ## 인증/인가
 - JWT를 이용한 인증/인가 플로우 정리
