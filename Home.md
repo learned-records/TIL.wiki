@@ -96,3 +96,4 @@ Welcome to the TIL wiki!
 ---
 ## Spring 3.3.1의 Pageable 변경 사항
 - @EnableSpringDataWebSupport(PageSerializationMode = VIA_DTO)
+- 여러 Redis Configurations을 설정하는 방법 : RedisCacheManager.withInitialCacheConfigurations
