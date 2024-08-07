@@ -91,3 +91,8 @@ Welcome to the TIL wiki!
 ## MSA
 - Service Discovery
 - API G/W
+
+
+---
+## Spring 3.3.1의 Pageable 변경 사항
+- @EnableSpringDataWebSupport(PageSerializationMode = VIA_DTO)
