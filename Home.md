@@ -97,3 +97,4 @@ Welcome to the TIL wiki!
 ## Spring 3.3.1의 Pageable 변경 사항
 - @EnableSpringDataWebSupport(PageSerializationMode = VIA_DTO)
 - 여러 Redis Configurations을 설정하는 방법 : RedisCacheManager.withInitialCacheConfigurations
+- RedisSerializer.json() 사용시 주의 사항 : Spring Security 적용된 Project의 경우 Redis에 Session 정보를 저장하는 과정에서 usernamepasswordAuthenticationToken 생성 시 no Creators, like default constructor exist, cannot deserialize from Object value(no delegate- or property-based Creator) 예외 발생에 주의
